@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelVista - Professional Tour & Travel Agency</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Embark on unforgettable journeys with TravelVista. Explore popular destinations, featured tour packages, and custom travel experiences. Book your dream vacation today!">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="mainHeader">
+        <div class="container navbar">
+            <a href="index.html" class="logo" id="headerLogo">
+                <i class="fa-solid fa-compass"></i> Travel<span>Vista</span>
+            </a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active" id="navHome">Home</a>
+                <a href="about.html" id="navAbout">About</a>
+                <a href="packages.html" id="navPackages">Packages</a>
+                <a href="gallery.html" id="navGallery">Gallery</a>
+                <a href="contact.html" id="navContact">Contact</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="packages.html" class="btn btn-primary" id="navBookBtn" style="padding: 10px 24px; font-size: 0.95rem;">Book Now</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider" id="heroSlider">
+        <!-- Slide 1 -->
+        <div class="slide active" style="background-image: url('images/slider1.jpg');">
+            <div class="slide-content">
+                <h1>Explore the World's <span>Hidden Jewels</span></h1>
+                <p>Discover breathtaking landscapes, vibrant cityscapes, and unique cultural histories with our expertly curated travel packages.</p>
+                <a href="packages.html" class="btn btn-accent" id="exploreBtn1">Explore Packages <i class="fa-solid fa-arrow-trend-up"></i></a>
+            </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide" style="background-image: url('images/slider2.jpg');">
+            <div class="slide-content">
+                <h1>Crafting Your <span>Perfect Journey</span></h1>
+                <p>From alpine trekking to tranquil overwater bungalows, we customize every detail to match your travel passions.</p>
+                <a href="packages.html" class="btn btn-accent" id="exploreBtn2">Explore Packages <i class="fa-solid fa-arrow-trend-up"></i></a>
+            </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="slide" style="background-image: url('images/slider3.jpg');">
+            <div class="slide-content">
+                <h1>Unleash the <span>Ultimate Adventure</span></h1>
+                <p>Step out of your comfort zone and dive into adrenaline-pumping expeditions across global wonders.</p>
+                <a href="packages.html" class="btn btn-accent" id="exploreBtn3">Explore Packages <i class="fa-solid fa-arrow-trend-up"></i></a>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <button class="slider-control slider-prev" id="sliderPrev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-control slider-next" id="sliderNext" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+        
+        <!-- Slider Dots -->
+        <div class="slider-dots" id="sliderDots"></div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section-padding" id="whyChooseUs" style="background-color: var(--bg-primary);">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Why TravelVista</span>
+                <h2 class="section-title">The Ultimate Travel Partner</h2>
+                <p class="section-desc">We go above and beyond to make sure your travel experiences are seamless, safe, memorable, and rich in discovery.</p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card" id="whyCard1">
+                    <div class="why-icon">
+                        <i class="fa-solid fa-map-location-dot fa-2x"></i>
+                    </div>
+                    <h3>Curated Itineraries</h3>
+                    <p>Designed by destination specialists to give you authentic experiences, local flavors, and iconic sights.</p>
+                </div>
+                <div class="why-card" id="whyCard2">
+                    <div class="why-icon">
+                        <i class="fa-solid fa-wallet fa-2x"></i>
+                    </div>
+                    <h3>Best Value Guarantee</h3>
+                    <p>Get premium accommodations and services at highly competitive rates, with absolute price transparency.</p>
+                </div>
+                <div class="why-card" id="whyCard3">
+                    <div class="why-icon">
+                        <i class="fa-solid fa-user-shield fa-2x"></i>
+                    </div>
+                    <h3>Safe & Secure Booking</h3>
+                    <p>Enjoy peace of mind with vetted partners, comprehensive travel insurance assistance, and secure checkouts.</p>
+                </div>
+                <div class="why-card" id="whyCard4">
+                    <div class="why-icon">
+                        <i class="fa-solid fa-headset fa-2x"></i>
+                    </div>
+                    <h3>24/7 Concierge Support</h3>
+                    <p>Our dedicated travel coordinators are available round-the-clock to assist you at every phase of your journey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section class="section-padding" id="popularDestinations" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Top Destinations</span>
+                <h2 class="section-title">Most Loved Getaways</h2>
+                <p class="section-desc">Explore the places travelers are raving about. These handpicked global cities combine history, culture, and beauty.</p>
+            </div>
+
+            <div class="destinations-grid">
+                <!-- Paris -->
+                <div class="dest-card" id="destParis" onclick="window.location.href='packages.html?search=Paris'">
+                    <img src="images/destinations/paris.jpg" alt="Paris" class="dest-image">
+                    <div class="dest-overlay">
+                        <h3 class="dest-title">Paris, France</h3>
+                        <div class="dest-meta">
+                            <span>Art, Fashion & Romance</span>
+                            <span class="dest-packages-count">1 Package</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tokyo -->
+                <div class="dest-card" id="destTokyo" onclick="window.location.href='packages.html?search=Tokyo'">
+                    <img src="images/destinations/tokyo.jpg" alt="Tokyo" class="dest-image">
+                    <div class="dest-overlay">
+                        <h3 class="dest-title">Tokyo, Japan</h3>
+                        <div class="dest-meta">
+                            <span>Futuristic Tech & Tradition</span>
+                            <span class="dest-packages-count">1 Package</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Bali -->
+                <div class="dest-card" id="destBali" onclick="window.location.href='packages.html?search=Bali'">
+                    <img src="images/destinations/bali.jpg" alt="Bali" class="dest-image">
+                    <div class="dest-overlay">
+                        <h3 class="dest-title">Bali, Indonesia</h3>
+                        <div class="dest-meta">
+                            <span>Tropical Paradise & Shrines</span>
+                            <span class="dest-packages-count">1 Package</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Rome -->
+                <div class="dest-card" id="destRome" onclick="window.location.href='packages.html?search=Rome'">
+                    <img src="images/destinations/rome.jpg" alt="Rome" class="dest-image">
+                    <div class="dest-overlay">
+                        <h3 class="dest-title">Rome, Italy</h3>
+                        <div class="dest-meta">
+                            <span>Ancient History & Cuisine</span>
+                            <span class="dest-packages-count">1 Package</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Packages Section -->
+    <section class="section-padding" id="featuredPackages">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Special Packages</span>
+                <h2 class="section-title">Featured Tour Packages</h2>
+                <p class="section-desc">Experience the best with our highest-rated travel deals. Fully customizable to meet your dates and passenger groups.</p>
+            </div>
+
+            <div class="packages-grid">
+                <!-- Package 1: Maldives -->
+                <div class="package-card" id="pkgCardMaldives">
+                    <div class="package-img-container">
+                        <span class="package-badge honeymoon">Trending</span>
+                        <img src="images/packages/honeymoon.jpg" alt="Romantic Maldives Escape" class="package-image">
+                        <span class="package-price-tag">$1899</span>
+                    </div>
+                    <div class="package-body">
+                        <div class="package-rating">
+                            <i class="fa-solid fa-star"></i> 4.9 <span>(148 reviews)</span>
+                        </div>
+                        <h3 class="package-title">Romantic Maldives Escape</h3>
+                        <p class="package-desc">Indulge in a luxurious, romantic getaway in a private overwater villa surrounded by turquoise waters and white sand beaches.</p>
+                        <div class="package-meta">
+                            <div class="package-meta-item">
+                                <i class="fa-regular fa-clock"></i> 5 Days / 4 Nights
+                            </div>
+                            <div class="package-meta-item">
+                                <i class="fa-solid fa-location-dot"></i> Maldives
+                            </div>
+                        </div>
+                        <div class="package-actions">
+                            <a href="packages.html" class="btn btn-outline" style="text-align: center;">View Details</a>
+                            <a href="packages.html" class="btn btn-primary" style="text-align: center;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 2: Swiss Alps -->
+                <div class="package-card" id="pkgCardSwiss">
+                    <div class="package-img-container">
+                        <span class="package-badge adventure">Best Seller</span>
+                        <img src="images/packages/adventure.jpg" alt="Swiss Alps Adventure" class="package-image">
+                        <span class="package-price-tag">$2499</span>
+                    </div>
+                    <div class="package-body">
+                        <div class="package-rating">
+                            <i class="fa-solid fa-star"></i> 4.8 <span>(95 reviews)</span>
+                        </div>
+                        <h3 class="package-title">Swiss Alps Adventure</h3>
+                        <p class="package-desc">Embark on an adrenaline-pumping journey through the majestic Swiss Alps, featuring hiking, paragliding, and scenic railway tours.</p>
+                        <div class="package-meta">
+                            <div class="package-meta-item">
+                                <i class="fa-regular fa-clock"></i> 7 Days / 6 Nights
+                            </div>
+                            <div class="package-meta-item">
+                                <i class="fa-solid fa-location-dot"></i> Switzerland
+                            </div>
+                        </div>
+                        <div class="package-actions">
+                            <a href="packages.html" class="btn btn-outline" style="text-align: center;">View Details</a>
+                            <a href="packages.html" class="btn btn-primary" style="text-align: center;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 3: Kyoto -->
+                <div class="package-card" id="pkgCardKyoto">
+                    <div class="package-img-container">
+                        <span class="package-badge international">Cultural Tour</span>
+                        <img src="images/packages/culture.jpg" alt="Kyoto Heritage Tour" class="package-image">
+                        <span class="package-price-tag">$1650</span>
+                    </div>
+                    <div class="package-body">
+                        <div class="package-rating">
+                            <i class="fa-solid fa-star"></i> 4.9 <span>(180 reviews)</span>
+                        </div>
+                        <h3 class="package-title">Kyoto Heritage Tour</h3>
+                        <p class="package-desc">Immerse yourself in traditional Japanese culture. Visit historic shrines, stroll bamboo forests, and witness a tea ceremony.</p>
+                        <div class="package-meta">
+                            <div class="package-meta-item">
+                                <i class="fa-regular fa-clock"></i> 5 Days / 4 Nights
+                            </div>
+                            <div class="package-meta-item">
+                                <i class="fa-solid fa-location-dot"></i> Japan
+                            </div>
+                        </div>
+                        <div class="package-actions">
+                            <a href="packages.html" class="btn btn-outline" style="text-align: center;">View Details</a>
+                            <a href="packages.html" class="btn btn-primary" style="text-align: center;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 50px;">
+                <a href="packages.html" class="btn btn-outline" id="viewAllBtn">View All Tour Packages <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="mainFooter">
+        <div class="container footer-grid">
+            <!-- Col 1: About -->
+            <div class="footer-col footer-about" id="footerColAbout">
+                <a href="index.html" class="logo" style="margin-bottom: 20px; display: inline-block;">
+                    <i class="fa-solid fa-compass"></i> Travel<span>Vista</span>
+                </a>
+                <p>TravelVista is a premier travel agency dedicated to curating luxury, adventure, and family travel packages across the globe. Let us lead you to your next horizon.</p>
+                <div class="footer-socials">
+                    <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <!-- Col 2: Navigation Links -->
+            <div class="footer-col" id="footerColLinks">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About TravelVista</a></li>
+                    <li><a href="packages.html">Tour Packages</a></li>
+                    <li><a href="gallery.html">Travel Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <!-- Col 3: Contact Info -->
+            <div class="footer-col" id="footerColContact">
+                <h3>Contact Info</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        450 Park Avenue South,<br>New York, NY 10016
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                        +1 (212) 555-0199
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>
+                        booking@travelvista.com
+                    </li>
+                </ul>
+            </div>
+            <!-- Col 4: Newsletter -->
+            <div class="footer-col" id="footerColNewsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive exclusive deals, travel guides, and early access notifications.</p>
+                <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); alert('Thank you for subscribing to our newsletter!'); this.reset();">
+                    <input type="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email for Newsletter">
+                    <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 TravelVista Inc. All rights reserved. Designed for excellence.</p>
+            <div class="footer-legal-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>

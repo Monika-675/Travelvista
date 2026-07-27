@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Packages & Services - TravelVista</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Browse our featured domestic, international, adventure, family, and honeymoon tour packages. Filter by category, search by destination, and book instantly.">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="mainHeader">
+        <div class="container navbar">
+            <a href="index.html" class="logo" id="headerLogo">
+                <i class="fa-solid fa-compass"></i> Travel<span>Vista</span>
+            </a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" id="navHome">Home</a>
+                <a href="about.html" id="navAbout">About</a>
+                <a href="packages.html" class="active" id="navPackages">Packages</a>
+                <a href="gallery.html" id="navGallery">Gallery</a>
+                <a href="contact.html" id="navContact">Contact</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="packages.html" class="btn btn-primary" id="navBookBtn" style="padding: 10px 24px; font-size: 0.95rem;">Book Now</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Packages Hero Section -->
+    <section class="packages-hero" id="packagesHero">
+        <div class="container" style="color: #fff; z-index: 2;">
+            <h1 class="page-title">Our Tour Packages</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/ Tour Packages</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter Container Section -->
+    <section class="section-padding" style="padding-top: 0; background-color: var(--bg-primary);">
+        <div class="container">
+            <!-- Search & Filters Panel -->
+            <div class="filter-search-container" id="filterSearchPanel">
+                <div class="search-bar-container">
+                    <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+                    <input type="text" placeholder="Search by destination, package name, or country..." class="search-input" id="searchInput" aria-label="Search tour packages">
+                </div>
+                
+                <div class="filter-pills" id="categoryFilters">
+                    <button class="filter-pill active" data-filter="all">All Packages</button>
+                    <button class="filter-pill" data-filter="domestic">Domestic</button>
+                    <button class="filter-pill" data-filter="international">International</button>
+                    <button class="filter-pill" data-filter="adventure">Adventure</button>
+                    <button class="filter-pill" data-filter="family">Family</button>
+                    <button class="filter-pill" data-filter="honeymoon">Honeymoon</button>
+                </div>
+            </div>
+
+            <!-- Tour Packages Grid (Dynamic Generation) -->
+            <div class="packages-grid" id="packagesGrid" style="margin-top: 60px;">
+                <!-- Content generated via JavaScript (script.js) -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Modal -->
+    <div class="modal-overlay" id="detailsModal">
+        <div class="modal-container">
+            <!-- Content generated dynamically via JS when 'View Details' is clicked -->
+        </div>
+    </div>
+
+    <!-- Booking Form Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-container" style="max-width: 600px;">
+            <button class="modal-close" id="closeBookingModal">&times;</button>
+            <div class="modal-body">
+                <h2 class="modal-title" style="margin-bottom: 5px;">Book Your Journey</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 25px;">Please fill out the booking form below and our agents will finalize your itinerary.</p>
+                
+                <form class="booking-form" id="bookingForm" novalidate>
+                    <div class="form-grid">
+                        <!-- Package Name (Read-Only) -->
+                        <div class="form-group full-width">
+                            <label for="bookPackage">Selected Tour Package</label>
+                            <input type="text" id="bookPackage" class="form-input" readonly style="background-color: var(--bg-tertiary); cursor: not-allowed; font-weight: 600; color: var(--primary);">
+                            <span id="basePriceLabel" style="font-size: 0.85rem; color: var(--accent); font-weight: 700; margin-top: 4px; display: block;"></span>
+                        </div>
+                        
+                        <!-- Full Name -->
+                        <div class="form-group">
+                            <label for="bookName">Full Name</label>
+                            <input type="text" id="bookName" class="form-input" placeholder="e.g. John Doe" required>
+                            <span class="form-error"></span>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label for="bookEmail">Email Address</label>
+                            <input type="email" id="bookEmail" class="form-input" placeholder="e.g. johndoe@gmail.com" required>
+                            <span class="form-error"></span>
+                        </div>
+                        
+                        <!-- Phone Number -->
+                        <div class="form-group">
+                            <label for="bookPhone">Phone Number</label>
+                            <input type="tel" id="bookPhone" class="form-input" placeholder="e.g. +1 555-0199" required>
+                            <span class="form-error"></span>
+                        </div>
+                        
+                        <!-- Number of Travelers -->
+                        <div class="form-group">
+                            <label for="bookTravelers">Number of Travelers</label>
+                            <input type="number" id="bookTravelers" class="form-input" value="1" min="1" max="25" required>
+                            <span class="form-error"></span>
+                        </div>
+                        
+                        <!-- Travel Date -->
+                        <div class="form-group full-width">
+                            <label for="bookDate">Travel Departure Date</label>
+                            <input type="date" id="bookDate" class="form-input" required>
+                            <span class="form-error"></span>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary booking-submit-btn" id="bookingSubmitBtn">Confirm Booking Reservation <i class="fa-regular fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal Toast -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-container" style="max-width: 500px;">
+            <button class="modal-close" id="closeSuccessModal">&times;</button>
+            <div class="success-card">
+                <div class="success-icon-wrapper">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3 class="success-title" id="successModalTitle">Success!</h3>
+                <p class="success-desc" id="successModalText">Your action was completed successfully.</p>
+                <button class="btn btn-primary" onclick="document.getElementById('successModal').classList.remove('active'); document.body.style.overflow='';" style="padding: 10px 30px;">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="mainFooter">
+        <div class="container footer-grid">
+            <!-- Col 1: About -->
+            <div class="footer-col footer-about" id="footerColAbout">
+                <a href="index.html" class="logo" style="margin-bottom: 20px; display: inline-block;">
+                    <i class="fa-solid fa-compass"></i> Travel<span>Vista</span>
+                </a>
+                <p>TravelVista is a premier travel agency dedicated to curating luxury, adventure, and family travel packages across the globe. Let us lead you to your next horizon.</p>
+                <div class="footer-socials">
+                    <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <!-- Col 2: Navigation Links -->
+            <div class="footer-col" id="footerColLinks">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About TravelVista</a></li>
+                    <li><a href="packages.html">Tour Packages</a></li>
+                    <li><a href="gallery.html">Travel Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <!-- Col 3: Contact Info -->
+            <div class="footer-col" id="footerColContact">
+                <h3>Contact Info</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        450 Park Avenue South,<br>New York, NY 10016
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                        +1 (212) 555-0199
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>
+                        booking@travelvista.com
+                    </li>
+                </ul>
+            </div>
+            <!-- Col 4: Newsletter -->
+            <div class="footer-col" id="footerColNewsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive exclusive deals, travel guides, and early access notifications.</p>
+                <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); alert('Thank you for subscribing to our newsletter!'); this.reset();">
+                    <input type="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email for Newsletter">
+                    <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 TravelVista Inc. All rights reserved. Designed for excellence.</p>
+            <div class="footer-legal-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script>
+        // Special deep-link to trigger search query from home page click
+        const urlParams = new URLSearchParams(window.location.search);
+        const searchParam = urlParams.get('search');
+        if (searchParam) {
+            const searchField = document.getElementById("searchInput");
+            if (searchField) {
+                searchField.value = searchParam;
+                // Dispatch input event to fire dynamic search trigger
+                const event = new Event('input', { bubbles: true });
+                searchField.dispatchEvent(event);
+            }
+        }
+    </script>
+</body>
+</html>

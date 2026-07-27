@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - TravelVista</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Get in touch with TravelVista. Submit your inquiries, view our business hours, call our office, or find us on the map for personalized travel coordination.">
+    <!-- Leaflet.js Maps CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="mainHeader">
+        <div class="container navbar">
+            <a href="index.html" class="logo" id="headerLogo">
+                <i class="fa-solid fa-compass"></i> Travel<span>Vista</span>
+            </a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" id="navHome">Home</a>
+                <a href="about.html" id="navAbout">About</a>
+                <a href="packages.html" id="navPackages">Packages</a>
+                <a href="gallery.html" id="navGallery">Gallery</a>
+                <a href="contact.html" class="active" id="navContact">Contact</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="packages.html" class="btn btn-primary" id="navBookBtn" style="padding: 10px 24px; font-size: 0.95rem;">Book Now</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero" id="contactHero">
+        <div class="container" style="color: #fff; z-index: 2;">
+            <h1 class="page-title">Contact Us</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/ Contact Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Layout Section -->
+    <section class="section-padding" style="background-color: var(--bg-primary);">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Get in Touch</span>
+                <h2 class="section-title">We'd Love to Hear From You</h2>
+                <p class="section-desc">Have questions about a package, custom itinerary, or group discounts? Drop us a line and we will reply as soon as possible.</p>
+            </div>
+
+            <div class="contact-layout">
+                <!-- Info Panel -->
+                <div class="contact-info-panel" id="contactInfoPanel">
+                    <!-- Office Address -->
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-item-content">
+                            <h4>Main Office</h4>
+                            <p>450 Park Avenue South,<br>New York, NY 10016</p>
+                        </div>
+                    </div>
+                    <!-- Phone Number -->
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-item-content">
+                            <h4>Phone Support</h4>
+                            <p>Toll Free: +1 (800) 555-0150<br>Local: +1 (212) 555-0199</p>
+                        </div>
+                    </div>
+                    <!-- Email -->
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-item-content">
+                            <h4>Email Queries</h4>
+                            <p>General: info@travelvista.com<br>Bookings: booking@travelvista.com</p>
+                        </div>
+                    </div>
+                    <!-- Business Hours -->
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div class="contact-item-content" style="width: 100%;">
+                            <h4>Business Hours</h4>
+                            <table class="contact-hours-table">
+                                <tr>
+                                    <td>Monday - Friday</td>
+                                    <td>9:00 AM - 7:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Saturday</td>
+                                    <td>10:00 AM - 4:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Sunday</td>
+                                    <td>Closed</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Panel -->
+                <div class="contact-form-panel" id="contactFormPanel">
+                    <h3>Send Us a Message</h3>
+                    <p class="section-desc">Fields marked with * are required. We guarantee privacy of your credentials.</p>
+                    
+                    <form id="contactForm" novalidate>
+                        <div class="form-grid single-column">
+                            <!-- Full Name -->
+                            <div class="form-group">
+                                <label for="contactName">Full Name *</label>
+                                <input type="text" id="contactName" class="form-input" placeholder="e.g. Jane Doe" required>
+                                <span class="form-error">Please enter your name.</span>
+                            </div>
+                            
+                            <!-- Email Address -->
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address *</label>
+                                <input type="email" id="contactEmail" class="form-input" placeholder="e.g. janedoe@outlook.com" required>
+                                <span class="form-error">Please enter a valid email.</span>
+                            </div>
+                            
+                            <!-- Phone Number -->
+                            <div class="form-group">
+                                <label for="contactPhone">Phone Number *</label>
+                                <input type="tel" id="contactPhone" class="form-input" placeholder="e.g. +1 555-0199" required>
+                                <span class="form-error">Please enter a valid phone number.</span>
+                            </div>
+                            
+                            <!-- Subject -->
+                            <div class="form-group">
+                                <label for="contactSubject">Subject *</label>
+                                <input type="text" id="contactSubject" class="form-input" placeholder="e.g. Custom Honeymoon Package Enquiry" required>
+                                <span class="form-error">Subject must be at least 5 characters.</span>
+                            </div>
+                            
+                            <!-- Message Content -->
+                            <div class="form-group">
+                                <label for="contactMessage">Your Message *</label>
+                                <textarea id="contactMessage" class="form-input" rows="6" placeholder="Write your detailed questions or requests here (minimum 15 characters)..." required style="resize: vertical;"></textarea>
+                                <span class="form-error">Message must be at least 15 characters.</span>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="margin-top: 24px; width: 100%; padding: 14px; font-weight: 700;">Send Message <i class="fa-regular fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Leaflet.js Interactive Map -->
+            <div class="map-section">
+                <div class="text-center" style="margin-bottom: 24px;">
+                    <span class="section-subtitle">Our Location</span>
+                    <h3 class="section-title" style="font-size: 1.8rem;">Visit TravelVista HQ</h3>
+                </div>
+                <div class="map-container" id="map"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal Toast -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-container" style="max-width: 500px;">
+            <button class="modal-close" id="closeSuccessModal">&times;</button>
+            <div class="success-card">
+                <div class="success-icon-wrapper">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3 class="success-title" id="successModalTitle">Success!</h3>
+                <p class="success-desc" id="successModalText">Your message was sent successfully.</p>
+                <button class="btn btn-primary" onclick="document.getElementById('successModal').classList.remove('active'); document.body.style.overflow='';" style="padding: 10px 30px;">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="mainFooter">
+        <div class="container footer-grid">
+            <!-- Col 1: About -->
+            <div class="footer-col footer-about" id="footerColAbout">
+                <a href="index.html" class="logo" style="margin-bottom: 20px; display: inline-block;">
+                    <i class="fa-solid fa-compass"></i> Travel<span>Vista</span>
+                </a>
+                <p>TravelVista is a premier travel agency dedicated to curating luxury, adventure, and family travel packages across the globe. Let us lead you to your next horizon.</p>
+                <div class="footer-socials">
+                    <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <!-- Col 2: Navigation Links -->
+            <div class="footer-col" id="footerColLinks">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About TravelVista</a></li>
+                    <li><a href="packages.html">Tour Packages</a></li>
+                    <li><a href="gallery.html">Travel Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <!-- Col 3: Contact Info -->
+            <div class="footer-col" id="footerColContact">
+                <h3>Contact Info</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        450 Park Avenue South,<br>New York, NY 10016
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                        +1 (212) 555-0199
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>
+                        booking@travelvista.com
+                    </li>
+                </ul>
+            </div>
+            <!-- Col 4: Newsletter -->
+            <div class="footer-col" id="footerColNewsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive exclusive deals, travel guides, and early access notifications.</p>
+                <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); alert('Thank you for subscribing to our newsletter!'); this.reset();">
+                    <input type="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email for Newsletter">
+                    <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 TravelVista Inc. All rights reserved. Designed for excellence.</p>
+            <div class="footer-legal-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet.js Map script dependencies (must be loaded before script.js) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- Custom Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
